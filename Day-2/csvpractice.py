@@ -23,9 +23,7 @@ with open("prac.csv", "r") as file:
         print(row[0])
 
 # we can also read, csv as a dictionary
-
 with open("prac.csv", "r") as file:
     reader = csv.DictReader(file)
-
     for row in reader:
         print(row)
