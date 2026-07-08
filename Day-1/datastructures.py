@@ -78,11 +78,12 @@ ls = [5,3,4,2,1]
 #heapify converts the list to a heap
 heapq.heapify(ls)
 heapq.heappush(ls,10)
+smallest = heapq.heappop(ls) # pops and returns the smallest element in the heap
 
 #tuple unpacking
 t = (1,2,3)
 a , b , c = t
-# also we can perform extended unpacking
+# also we can perform extended unpacking , only 1 * is allowed in an unpacking
 a , *b , c = [1,2,3,4,5]
 print(a)
 print(b)

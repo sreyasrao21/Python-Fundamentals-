@@ -119,9 +119,9 @@ np.sqrt(arr) # returns the array as a sq root
 #np.sum(mat,axis = 1, keepdims = True) => [[6],[15]]
 
 #RESHAPING ARRAYS
-#ml requires us to reshape data, that's why this feature exists in numpy
+# ml requires us to reshape data, that's why this feature exists in numpy
 # How reshaping works
-# conceptually flatten out the matrix, i.e. form a 1d array
+# conceptually flatten out the matrix, i.e. form a 1D array
 # then based on this array, fill row by row in the new matrix
 # to use reshape, we must ensure that the number of elements of the new matrix are equal in number with the original array
 

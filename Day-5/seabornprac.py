@@ -9,9 +9,9 @@ seaborn has inbuilt datasets for practice
 -iris(flower classification)
 -titanic(survival prediction)
 '''
+sns.get_dataset_names() # to view all the preloaded datasets with seaborn
 
 tips = sns.load_dataset('tips')
-sns.get_dataset_names() # to view all the preloaded datasets with seaborn
 # sns.set_theme(style="whitegrid") # is the default
 sns.set_theme(style='darkgrid')
 sns.set_palette("pastel")
